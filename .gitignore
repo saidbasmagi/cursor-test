@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environment
+.venv/
+
+# Django stuff
+*.log
+staticfiles/
+media/
+
+# IDEs
+.vscode/
+.idea/
